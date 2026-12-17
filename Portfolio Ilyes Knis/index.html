@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilyes Knis | Portfolio BTS SIO</title>
+  <meta name="description" content="Portfolio d'Ilyes Knis, étudiant en BTS SIO à l'Efrei en formation initiale.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- Barre latérale : identité, menu vertical, réseaux -->
+    <header class="sidebar">
+      <a href="index.html" class="brand">
+        <span class="initials" aria-hidden="true">IK</span>
+        <span><strong>Ilyes Knis</strong><small>Étudiant BTS SIO</small></span>
+      </a>
+      <div class="topbar">
+        <a href="index.html" class="brand">
+          <span class="initials" aria-hidden="true">IK</span>
+          <span><strong>Ilyes Knis</strong></span>
+        </a>
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      </div>
+      <nav aria-label="Menu principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/competences.html">Compétences</a></li>
+          <li><a href="pages/projets.html">Projets</a></li>
+          <li><a href="pages/veille.html">Veille</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/ilyes-k-a5942643b/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="https://github.com/ilyesknis05" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+        <a href="mailto:ilyesknis05@gmail.com" aria-label="E-mail">@</a>
+      </div>
+    </header>
+
+    <div class="content">
+      <main>
+        <!-- Présentation : seul titre h1 de la page -->
+        <section class="hero" aria-labelledby="titre-principal">
+          <div class="container hero-grid">
+            <div>
+              <p class="tag">&gt; Bonjour, je suis</p>
+              <h1 id="titre-principal">Ilyes <span>Knis</span></h1>
+              <p class="subtitle">Étudiant en BTS SIO · Formation initiale à l'Efrei</p>
+              <p class="intro">
+                Passionné d'informatique et d'électronique depuis le lycée (bac pro CIEL : cybersécurité,
+                informatique et réseaux, électronique), je poursuis aujourd'hui en BTS Services Informatiques
+                aux Organisations. Bienvenue sur mon portfolio : parcours, compétences et projets.
+              </p>
+            </div>
+
+            <aside class="id-card" aria-label="En bref">
+              <dl>
+                <dt>Formation</dt><dd>BTS SIO · Efrei</dd>
+                <dt>Rythme</dt><dd>Formation initiale</dd>
+                <dt>Région</dt><dd>Île-de-France</dd>
+                <dt>Recherche</dt><dd>Stage</dd>
+              </dl>
+              <div class="btns stack">
+                <a href="pages/projets.html" class="btn btn-primary">Voir mes projets</a>
+                <a href="pages/contact.html" class="btn btn-outline">Me contacter</a>
+                <a href="assets/docs/CV-Ilyes-Knis.pdf" class="btn btn-ghost" download>Télécharger mon CV</a>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- Résumé du parcours -->
+        <section class="section-alt" aria-labelledby="titre-en-bref">
+          <div class="container">
+            <h2 id="titre-en-bref">En bref</h2>
+            <div class="grid">
+              <article class="card">
+                <p class="meta">Formation</p>
+                <h3>BTS SIO</h3>
+                <p>Services Informatiques aux Organisations à l'Efrei, en formation initiale.</p>
+              </article>
+              <article class="card">
+                <p class="meta">Parcours</p>
+                <h3>Bac pro CIEL</h3>
+                <p>Cybersécurité, informatique et réseaux, électronique · Lycée polyvalent de Cachan.</p>
+              </article>
+              <article class="card">
+                <p class="meta">Points forts</p>
+                <h3>Matériel et virtualisation</h3>
+                <p>Montage de PC, machines virtuelles, Arduino et soudure.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="container">
+          <p>© <span id="year"></span> Ilyes Knis · Portfolio BTS SIO</p>
+          <p><a href="pages/mentions-legales.html">Mentions légales</a> · <a href="pages/confidentialite.html">Confidentialité</a></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets | Ilyes Knis</title>
+  <meta name="description" content="Projets et réalisations d'Ilyes Knis en formation.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- Barre latérale : identité, menu vertical, réseaux -->
+    <header class="sidebar">
+      <a href="../index.html" class="brand">
+        <span class="initials" aria-hidden="true">IK</span>
+        <span><strong>Ilyes Knis</strong><small>Étudiant BTS SIO</small></span>
+      </a>
+      <div class="topbar">
+        <a href="../index.html" class="brand">
+          <span class="initials" aria-hidden="true">IK</span>
+          <span><strong>Ilyes Knis</strong></span>
+        </a>
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      </div>
+      <nav aria-label="Menu principal">
+        <ul class="nav-links">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="veille.html">Veille</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/ilyes-k-a5942643b/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        <a href="https://github.com/ilyesknis05" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+        <a href="mailto:ilyesknis05@gmail.com" aria-label="E-mail">@</a>
+      </div>
+    </header>
+
+    <div class="content">
+      <main>
+        <div class="page-title">
+          <div class="container">
+            <p class="kicker">/projets</p>
+            <h1>Projets et réalisations</h1>
+            <p>Les projets que j'ai menés en formation, au lycée (bac pro CIEL) puis à l'Efrei en BTS SIO.</p>
+          </div>
+        </div>
+
+        <section>
+          <div class="container">
+            <div class="stats" aria-label="Synthèse">
+              <div class="stat"><strong>4</strong><span>projets présentés</span></div>
+              <div class="stat"><strong>Matériel · Systèmes</strong><span>domaines travaillés</span></div>
+              <div class="stat"><strong>Formation initiale</strong><span>Efrei · BTS SIO</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-alt" aria-labelledby="titre-formation">
+          <div class="container">
+            <h2 id="titre-formation">En formation</h2>
+            <div class="grid">
+              <article class="card real">
+                <p class="meta">Matériel</p>
+                <h3>Montage de PC</h3>
+                <p>Assemblage complet d'un ordinateur à partir de ses composants.</p>
+                <ul>
+                  <li>Choix et vérification de la compatibilité des composants</li>
+                  <li>Assemblage (carte mère, processeur, RAM, stockage, alimentation)</li>
+                  <li>Installation du système et des pilotes, tests</li>
+                </ul>
+                <div class="badges"><span class="badge">Hardware</span><span class="badge">Windows</span></div>
+              </article>
+
+              <article class="card real">
+                <p class="meta">Virtualisation</p>
+                <h3>Machines virtuelles</h3>
+                <p>Création et configuration de machines virtuelles pour tester des systèmes et services.</p>
+                <ul>
+                  <li>Création de VM et installation de systèmes</li>
+                  <li>Configuration réseau des machines</li>
+                  <li>Instantanés pour revenir à un état stable</li>
+                </ul>
+                <p class="detail"><span class="todo">À préciser : logiciel utilisé, systèmes installés</span></p>
+                <div class="badges"><span class="badge">VirtualBox</span><span class="badge">Windows</span><span class="badge">Linux</span></div>
+              </article>
+
+              <article class="card real">
+                <p class="meta">Électronique</p>
+                <h3>Projet Arduino et soudure</h3>
+                <p>Réalisation de montages électroniques programmés.</p>
+                <ul>
+                  <li>Câblage de capteurs et composants</li>
+                  <li>Programmation de la carte Arduino</li>
+                  <li>Soudure de composants sur circuit</li>
+                </ul>
+                <p class="detail"><span class="todo">À préciser : sujet du projet, résultat obtenu</span></p>
+                <div class="badges"><span class="badge">Arduino</span><span class="badge">C/C++</span><span class="badge">Soudure</span></div>
+              </article>
+
+              <article class="card real">
+                <p class="meta">Web</p>
+                <h3>Portfolio et veille</h3>
+                <p>Conception de ce site et mise en place d'une veille technologique.</p>
+                <ul>
+                  <li>Site statique HTML / CSS / JavaScript, adapté au mobile</li>
+                  <li>Mentions légales et respect du RGPD</li>
+                  <li>Veille sur un sujet informatique</li>
+                </ul>
+                <div class="badges"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <div class="container">
+            <p>Le lien entre ces projets et les compétences du BTS SIO est détaillé dans le
+              <a href="competences.html">tableau de synthèse</a>.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="container">
+          <p>© <span id="year"></span> Ilyes Knis · Portfolio BTS SIO</p>
+          <p><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
